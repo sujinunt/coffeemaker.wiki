@@ -35,20 +35,20 @@
 <tr>
 <td>5</td>
 <td>Add Inventory</td>
-<td>8, 9</td>
-<td align="center">8 - Pass<br>9 - Pass</td>
+<td>8, 9, 10, 11, 12, 13, 14, 15, 16</td>
+<td align="center">8 - Pass<br>9 - Pass<br>10 - Pass<br>11 - Fail<br>12 - Pass<br>13 - Pass<br>14 - Pass<br>15 - Pass<br>16 - Pass</td>
 </tr>
 <tr>
 <td>6</td>
 <td>Check Inventory</td>
-<td></td>
-<td align="center"></td>
+<td>17</td>
+<td align="center">17 - Pass</td>
 </tr>
 <tr>
 <td>7</td>
 <td>Purchase Beverage</td>
-<td>10, 11</td>
-<td align="center">10 - Pass<br>11 - Pass</td>
+<td>18, 19, 20, 21, 22, 23, 24</td>
+<td align="center">18 - Pass<br>19 - Pass<br>20 - Pass<br>21 - Pass<br>22 - Pass<br>23 - Pass<br>24 - Pass</td>
 </tr>
 </tbody>
 </table>
