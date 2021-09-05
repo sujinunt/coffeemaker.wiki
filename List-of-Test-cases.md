@@ -58,19 +58,97 @@
 </tr>
 <tr>
 <td>9</td>
-<td>testAddInventoryException()</td>
-<td>Test add invalid inventory to the coffee maker</td>
+<td>testAddCoffeeWithNegativeQuantity()</td>
+<td>Test add coffee with negative quantity number to inventory</td>
 <td>5</td>
 </tr>
+<tr>
 <td>10</td>
+<td>testAddMilkWithNegativeQuantity()</td>
+<td>Test add milk with negative quantity number to inventory</td>
+<td>5</td>
+</tr>
+<tr>
+<td>11</td>
+<td>testAddSugarWithNegativeQuantity()</td>
+<td>Test add sugar with negative quantity number to inventory</td>
+<td>5</td>
+</tr>
+<tr>
+<td>12</td>
+<td>testAddChocolateWithNegativeQuantity()</td>
+<td>Test add chocolate with negative quantity number to inventory</td>
+<td>5</td>
+</tr>
+<tr>
+<td>13</td>
+<td>testAddCoffeeWithNonNumericString()</td>
+<td>Test add coffee with non-numeric string to inventory</td>
+<td>5</td>
+</tr>
+<tr>
+<td>14</td>
+<td>testAddMilkWithNonNumericString()</td>
+<td>Test add milk with non-numeric string to inventory</td>
+<td>5</td>
+</tr>
+<tr>
+<td>15</td>
+<td>testAddSugarWithNonNumericString()</td>
+<td>Test add sugar with non-numeric string to inventory</td>
+<td>5</td>
+</tr>
+<tr>
+<td>16</td>
+<td>testAddChocolateWithNonNumericString()</td>
+<td>Test add chocolate with non-numeric string to inventory</td>
+<td>5</td>
+</tr>
+<tr>
+<td>17</td>
+<td>testCheckInventory()</td>
+<td>Test the inventory is correct result</td>
+<td>6</td>
+</tr>
+<td>18</td>
 <td>testMakeCoffee()</td>
 <td>Test making a beverage with a valid recipe</td>
 <td>7</td>
 </tr>
 <tr>
-<td>11</td>
+<td>19</td>
 <td>testMakeCoffeeButNotDepositEnoughMoney()</td>
 <td>Test make coffee, selecting the valid recipe but not deposit enough money</td>
+<td>7</td>
+</tr>
+<tr>
+<td>20</td>
+<td>testMakeNullCoffee()</td>
+<td>Test make coffee with null recipe</td>
+<td>7</td>
+</tr>
+<tr>
+<td>21</td>
+<td>testMakeCoffeeButOverAmountStockOfChocolate()</td>
+<td>Test make coffee with the over amount stock of chocolate</td>
+<td>7</td>
+</tr>
+<tr>
+<td>22</td>
+<td>testMakeCoffeeButOverAmountStockOfCoffee()</td>
+<td>Test make coffee with the over amount stock of coffee</td>
+<td>7</td>
+</tr>
+<tr>
+<td>23</td>
+<td>testMakeCoffeeButOverAmountStockOfMilk()</td>
+<td>Test make coffee with the over amount stock of milk</td>
+<td>7</td>
+</tr>
+<tr>
+<td>24</td>
+<td>testMakeCoffeeButOverAmountStockOfSugar()</td>
+<td>Test make coffee with the over amount stock of sugar</td>
 <td>7</td>
 </tr>
 </tbody>
